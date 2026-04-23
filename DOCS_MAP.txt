@@ -1,0 +1,287 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                    ║
+║               📚 DOCUMENTATION MAP - READ THESE FILES IN ORDER                   ║
+║                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+🔴 START HERE (You are here!)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📄 FOR_YOU.txt (this file if you're reading the .txt version)
+   → 20-point summary of everything
+   → Read this first (10 min)
+   → "I just want to know what I have"
+
+↓↓↓ THEN READ ↓↓↓
+
+🟡 OVERVIEW (High-level, not technical)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📖 START_HERE.md
+   → What you have
+   → Quick 3-step start
+   → Project overview
+   → Read this second (10 min)
+   → "I want to get started NOW"
+
+↓↓↓ THEN REFERENCE ↓↓↓
+
+🟢 QUICK LOOKUP (When you need something fast)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 QUICK_REFERENCE.md
+   → File locations (what to edit)
+   → Common tasks (add project, change color)
+   → Commands cheatsheet
+   → Troubleshooting
+   → Look here when: "How do I...?"
+   → Refer to as needed during development
+
+↓↓↓ FOR COMPREHENSIVE GUIDE ↓↓↓
+
+🔵 COMPLETE GUIDE (Full explanations with examples)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📕 README.md
+   → How to use in VS Code
+   → How to update your CV data
+   → How to customize design
+   → How to deploy
+   → Step-by-step instructions
+   → Read this third (20 min)
+   → "I want full instructions"
+
+📗 SETUP_GUIDE.md
+   → Detailed step-by-step setup
+   → Project structure explained
+   → How to use locally
+   → How to deploy (multiple options)
+   → How to customize
+   → Read when: "I need detailed instructions"
+
+↓↓↓ FOR TECHNICAL DETAILS ↓↓↓
+
+🟣 DEEP DIVE (Architecture & technical details)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📘 ARCHITECTURE.md
+   → Full tech stack explanation
+   → Why no database?
+   → How data flows through app
+   → Component breakdown
+   → Performance optimizations
+   → Customization guide (advanced)
+   → Read when: "I want to understand everything"
+   → For developers/curious minds
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                         READING PATHS (Choose yours)                            ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+👤 "I just want my portfolio online FAST"
+──────────────────────────────────────────────────────────────────────────────────
+1. This file (FOR_YOU.txt) ..................... 10 min
+2. START_HERE.md .............................. 10 min
+3. npm install && npm run dev .................. 5 min
+4. Edit /data/portfolio.ts .................... 20 min
+5. Deploy to Vercel (vercel.com) .............. 5 min
+   → Total: ~50 minutes. You're done!
+   → Refer to QUICK_REFERENCE.md if you get stuck
+
+
+👨‍💻 "I want to customize the design"
+──────────────────────────────────────────────────────────────────────────────────
+1. This file (FOR_YOU.txt) ..................... 10 min
+2. START_HERE.md .............................. 10 min
+3. README.md (Customize section) .............. 15 min
+4. Edit /app/globals.css for colors ........... 20 min
+5. Edit components in /components/ (optional) . 30 min+
+   → Total: ~1.5 hours. Fully customized!
+   → Use QUICK_REFERENCE.md as lookup
+
+
+🏗️ "I want to understand the entire system"
+──────────────────────────────────────────────────────────────────────────────────
+1. This file (FOR_YOU.txt) ..................... 10 min
+2. START_HERE.md .............................. 10 min
+3. ARCHITECTURE.md ............................ 20 min
+4. README.md (full read) ....................... 20 min
+5. SETUP_GUIDE.md ............................ 15 min
+6. Explore /components/ and /app/ ............ 30 min+
+   → Total: ~1.5 hours. Full understanding!
+   → You can now modify anything
+
+
+💼 "I just need quick answers"
+──────────────────────────────────────────────────────────────────────────────────
+1. This file (FOR_YOU.txt) ..................... 10 min
+2. QUICK_REFERENCE.md ......................... 5 min (refer as needed)
+3. Code first, ask questions later ............ ?
+   → Use QUICK_REFERENCE.md as your cheatsheet
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                      WHERE THINGS ARE LOCATED                                   ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+YOUR CV DATA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 /data/portfolio.ts
+   ↓ Contains your name, email, skills, projects, experience
+   ↓ THIS IS THE MAIN FILE TO EDIT
+   ↓ Everything else imports from here
+
+Portfolio is divided into:
+    → Hero Section (name, subtitle, buttons)
+    → About Section (education, languages, certifications)
+    → Skills Section (organized by category)
+    → Projects Section (all your projects)
+    → Experience Section (job history)
+    → Contact Section (contact form + info)
+    → Footer Section (links)
+
+
+COMPONENTS (UI SECTIONS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 /components/
+    ├── hero.tsx .................. Hero/intro section
+    ├── about.tsx ................. Education & certifications
+    ├── skills.tsx ................ Skills grid
+    ├── projects.tsx .............. Project showcase
+    ├── experience.tsx ............ Work history
+    ├── contact.tsx ............... Contact form & info
+    ├── navigation.tsx ............ Header + dark mode toggle
+    ├── footer.tsx ................ Footer
+    ├── theme-provider.tsx ........ Dark/light mode setup
+    └── /ui/ ...................... Pre-built UI components (don't edit)
+
+
+STYLING & LAYOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 /app/
+    ├── page.tsx .................. Main page (combines all sections)
+    ├── layout.tsx ................ Root layout & fonts
+    └── globals.css ............... Colors, fonts, global styles
+
+
+CONFIGURATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 /
+    ├── package.json .............. Dependencies list
+    ├── tsconfig.json ............. TypeScript config
+    ├── tailwind.config.ts ........ Tailwind CSS config
+    ├── next.config.mjs ........... Next.js config
+    └── components.json ........... shadcn/ui config
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                            COMMON TASKS                                         ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+🎯 TASK: Update my CV
+├─→ File: /data/portfolio.ts
+├─→ What: Replace ALL placeholder data with YOUR information
+└─→ Time: 20 min
+
+
+🎨 TASK: Change primary color
+├─→ File: /app/globals.css
+├─→ What: Find "--primary: oklch(0.38 0.16 265);" and change value
+└─→ Tool: https://oklch.evilmartians.io/
+
+
+🔤 TASK: Change fonts
+├─→ File: /app/layout.tsx
+├─→ What: Replace "Geist" with different Google Font
+└─→ Time: 5 min
+
+
+✨ TASK: Add a new project
+├─→ File: /data/portfolio.ts
+├─→ What: Add to "projects" array
+└─→ Time: 5 min
+
+
+🌐 TASK: Deploy to internet
+├─→ Service: Vercel.com
+├─→ Steps: Push to GitHub → Select repo → Click Deploy
+└─→ Time: 5 min
+
+
+💾 TASK: Save my work
+├─→ Command: git add . && git commit -m "message"
+├─→ Command: git push
+└─→ Vercel auto-deploys!
+
+
+🔧 TASK: Run locally
+├─→ Command: npm install (first time only)
+├─→ Command: npm run dev
+├─→ Open: http://localhost:3000
+└─→ Ctrl+C to stop
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                      FILE READING PRIORITY                                      ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+RIGHT NOW (10 min):
+    1. FOR_YOU.txt (this file) ........... Overview
+    2. START_HERE.md ..................... Quick start
+
+BEFORE CODING (25 min):
+    3. QUICK_REFERENCE.md ............... Quick lookup
+    4. README.md ........................ Detailed guide
+
+IF YOU GET STUCK:
+    → Check QUICK_REFERENCE.md first
+    → Then README.md for details
+    → Then ARCHITECTURE.md for technical info
+
+IF YOU WANT TO LEARN:
+    → Read ARCHITECTURE.md fully (20 min)
+    → Explore the /components/ and /app/ folders
+    → Check official docs (Next.js, React, Tailwind)
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                         YOUR NEXT STEPS                                         ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+✅ Step 1 (RIGHT NOW): Download & Extract
+   → Download portfolio.zip from v0.app
+   → Extract to your computer
+   → Open in VS Code
+
+✅ Step 2 (5 min): Install & Run
+   → Terminal: npm install
+   → Terminal: npm run dev
+   → Browser: http://localhost:3000
+
+✅ Step 3 (20 min): Edit Your Data
+   → Open: /data/portfolio.ts
+   → Replace ALL placeholder data with YOUR info
+   → Save (browser auto-updates!)
+
+✅ Step 4 (5 min): Deploy
+   → Terminal: git push origin main
+   → Vercel auto-deploys
+   → Get your live URL
+
+✅ Done! 🎉
+   → Your modern portfolio is online!
+   → Share with employers, friends, clients
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                    ║
+║                    YOU'RE READY TO LAUNCH YOUR PORTFOLIO!                       ║
+║                                                                                    ║
+║                     Pick a reading path above and start.                         ║
+║                        OR just follow "Your Next Steps".                          ║
+║                                                                                    ║
+║                              Good luck! 🚀                                        ║
+║                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════╝
